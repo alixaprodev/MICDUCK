@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=MicDuck Tray
+Comment=Pause/Resume MicDuck from system tray
+Exec=/home/ali/Desktop/projects/MicDuck/start-tray.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=10

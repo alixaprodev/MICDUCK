@@ -1,0 +1,15 @@
+[Unit]
+Description=Mic-Aware Audio Ducking (MicDuck)
+After=pipewire-pulse.service pulseaudio.service sound.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+# Replace /home/ali/Desktop/projects/MicDuck with your actual MicDuck path
+WorkingDirectory=/home/ali/Desktop/projects/MicDuck
+ExecStart=/home/ali/Desktop/projects/MicDuck/.venv/bin/python -m src.main
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,7 @@
+{
+  "duck_volume": 0.00,
+  "restore_volume": 0.5,
+  "mute_mode": false,
+  "poll_interval_ms": 300,
+  "restore_delay_ms": 200
+}
